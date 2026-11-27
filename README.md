@@ -139,7 +139,7 @@ Run the MATLAB script on your own system and save your actual plots in the `resu
 
 ## Author
 
-**Your Name**  
+Abdul Basit Awan  
 Electrical Engineering Student  
 Communication Systems | Signal Processing | MATLAB
 
